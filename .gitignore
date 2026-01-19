@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE/Editor temp files
+*.tmp.*
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+.claude/
+
+# User data (don't track personal uploads)
+user_sounds/*
+!user_sounds/.gitkeep
+
+# Local config (contains absolute paths)
+pad_config.json
+
+# Beat exports
+Beat_*.json
+
+# OS files
+.DS_Store
+Thumbs.db
