@@ -1,6 +1,9 @@
 # ComfyUI DrumPad
 
-A 16-pad drum machine and sequencer node for ComfyUI.
+A drum pad node for ComfyUI with configurable 16/64 pad layouts."
+
+https://github.com/user-attachments/assets/faed8461-bc53-4ed5-9e48-7020ee22a002
+
 
 ## Features
 - **Configurable Grid:** Switch between 4x4 (16 pads) and 8x8 (64 pads) layouts.
@@ -82,6 +85,7 @@ Note: Mouse must be over the node.
 Connect to **Save Audio** or **Preview Audio** nodes to listen to the result.
 
 ---
+https://github.com/user-attachments/assets/3d92a116-b8dd-41c8-8a99-50873fa7c1ec
 
 ## Installation
 
