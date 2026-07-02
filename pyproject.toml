@@ -1,0 +1,25 @@
+[project]
+name = "ComfyUI_DrumPad"
+version = "1.0.0"
+description = "Drum pad node for ComfyUI with configurable 16/64 pad layouts."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "SKBv0" }
+]
+keywords = ["comfyui", "audio", "drum", "sequencer", "frontend-extension"]
+classifiers = [
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "aiohttp",
+]
+
+[project.urls]
+Repository = "https://github.com/SKBv0/ComfyUI_DrumPad"
+"Bug Tracker" = "https://github.com/SKBv0/ComfyUI_DrumPad/issues"
+
+[tool.comfy]
+PublisherId = "skb"
+DisplayName = "ComfyUI DrumPad"
